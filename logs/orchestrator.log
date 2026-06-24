@@ -1,0 +1,44 @@
+2026-06-24 12:36:00,337 - FakeLLMClient - INFO - FakeLLM initialized (emulation mode)
+2026-06-24 12:36:00,337 - Orchestrator - INFO - Using FakeLLM (emulation mode)
+2026-06-24 12:36:00,341 - AnalystAgent - INFO - AnalystAgent initialized
+2026-06-24 12:36:00,341 - Orchestrator - INFO - AnalystAgent initialized
+2026-06-24 12:36:00,342 - Orchestrator - INFO - Orchestrator initialized
+2026-06-24 12:36:00,342 - Orchestrator - INFO - Agent 'test_agent' registered
+2026-06-24 12:36:11,692 - Orchestrator - INFO - Shutting down orchestrator...
+2026-06-24 12:36:11,692 - Orchestrator - INFO - Orchestrator shutdown complete
+2026-06-24 12:44:42,143 - FakeLLMClient - INFO - FakeLLM initialized (emulation mode)
+2026-06-24 12:44:42,143 - Orchestrator - INFO - Using FakeLLM (emulation mode)
+2026-06-24 12:44:42,144 - AnalystAgent - INFO - AnalystAgent initialized
+2026-06-24 12:44:42,144 - Orchestrator - INFO - AnalystAgent initialized
+2026-06-24 12:44:42,144 - Orchestrator - INFO - Orchestrator initialized
+2026-06-24 12:44:42,145 - Orchestrator - INFO - Agent 'test_agent' registered
+2026-06-24 12:45:10,277 - Orchestrator - INFO - Analyzing request via AnalystAgent: Создай приложение для управления задачами...
+2026-06-24 12:45:10,278 - AnalystAgent - INFO - Analyzing request: Создай приложение для управления задачами...
+2026-06-24 12:45:10,278 - AnalystAgent - INFO - Calling LLM...
+2026-06-24 12:45:10,278 - AnalystAgent - INFO - LLM response received (2175 chars)
+2026-06-24 12:45:10,278 - Orchestrator - ERROR - Analysis failed: 'ResponseParser' object has no attribute 'parse_and_validate'
+2026-06-24 12:45:10,278 - Main - ERROR - Analysis error: 'ResponseParser' object has no attribute 'parse_and_validate'
+Traceback (most recent call last):
+  File "C:\Users\Sur\PycharmProjects\D21\main.py", line 111, in main
+    plan = orchestrator.analyze_request(request)
+  File "C:\Users\Sur\PycharmProjects\D21\core\orchestrator.py", line 275, in analyze_request
+    plan = self.analyst.analyze(user_request)
+  File "C:\Users\Sur\PycharmProjects\D21\agents\analyst.py", line 182, in analyze
+    data, errors = self.parser.parse_and_validate(llm_response)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ResponseParser' object has no attribute 'parse_and_validate'
+2026-06-24 12:47:32,724 - Orchestrator - INFO - Shutting down orchestrator...
+2026-06-24 12:47:32,725 - Orchestrator - INFO - Orchestrator shutdown complete
+2026-06-24 12:47:35,611 - FakeLLMClient - INFO - FakeLLM initialized (emulation mode)
+2026-06-24 12:47:35,611 - Orchestrator - INFO - Using FakeLLM (emulation mode)
+2026-06-24 12:47:35,612 - AnalystAgent - INFO - AnalystAgent initialized
+2026-06-24 12:47:35,612 - Orchestrator - INFO - AnalystAgent initialized
+2026-06-24 12:47:35,612 - Orchestrator - INFO - Orchestrator initialized
+2026-06-24 12:47:35,613 - Orchestrator - INFO - Agent 'test_agent' registered
+2026-06-24 12:47:52,673 - Orchestrator - INFO - Analyzing request via AnalystAgent: Создай приложение для управления задачами...
+2026-06-24 12:47:52,673 - AnalystAgent - INFO - Analyzing request: Создай приложение для управления задачами...
+2026-06-24 12:47:52,674 - AnalystAgent - INFO - Calling LLM...
+2026-06-24 12:47:52,674 - AnalystAgent - INFO - LLM response received (2175 chars)
+2026-06-24 12:47:52,674 - AnalystAgent - INFO - Analysis completed successfully
+2026-06-24 12:49:28,571 - Orchestrator - INFO - Shutting down orchestrator...
+2026-06-24 12:49:28,571 - Orchestrator - INFO - Orchestrator shutdown complete

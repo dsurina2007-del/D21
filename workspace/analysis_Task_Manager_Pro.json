@@ -1,0 +1,99 @@
+{
+  "project_name": "Task Manager Pro",
+  "description": "Приложение для управления задачами с приоритетами и дедлайнами",
+  "requirements": {
+    "functional": [
+      "Создание, редактирование и удаление задач",
+      "Установка приоритетов и дедлайнов",
+      "Отметка выполнения задач",
+      "Фильтрация и сортировка задач"
+    ],
+    "non_functional": [
+      "Интуитивный пользовательский интерфейс",
+      "Быстродействие не более 100мс на операцию",
+      "Локальное хранение данных"
+    ]
+  },
+  "features": [
+    {
+      "name": "Создание задач",
+      "description": "Быстрое добавление новых задач",
+      "priority": "high"
+    },
+    {
+      "name": "Приоритеты",
+      "description": "Установка приоритета задачи",
+      "priority": "high"
+    },
+    {
+      "name": "Дедлайны",
+      "description": "Напоминания о сроках",
+      "priority": "medium"
+    },
+    {
+      "name": "Категории",
+      "description": "Группировка задач",
+      "priority": "low"
+    }
+  ],
+  "tech_stack": {
+    "language": "Python",
+    "frameworks": [
+      "PySide6",
+      "SQLite"
+    ],
+    "database": "SQLite"
+  },
+  "modules": [
+    {
+      "name": "UI Module",
+      "purpose": "Пользовательский интерфейс",
+      "dependencies": []
+    },
+    {
+      "name": "Database Module",
+      "purpose": "Работа с SQLite",
+      "dependencies": []
+    },
+    {
+      "name": "Task Manager",
+      "purpose": "Бизнес-логика задач",
+      "dependencies": [
+        "Database Module"
+      ]
+    }
+  ],
+  "timeline": {
+    "estimated_days": 14,
+    "phases": [
+      {
+        "name": "Проектирование",
+        "duration_days": 2,
+        "tasks": [
+          "Создание архитектуры",
+          "Дизайн UI"
+        ]
+      },
+      {
+        "name": "Разработка",
+        "duration_days": 10,
+        "tasks": [
+          "Реализация модулей",
+          "Интеграция"
+        ]
+      },
+      {
+        "name": "Тестирование",
+        "duration_days": 2,
+        "tasks": [
+          "Unit тесты",
+          "UI тесты"
+        ]
+      }
+    ]
+  },
+  "risks": [
+    "Недостаточная производительность при большом количестве задач",
+    "Сложность синхронизации между устройствами"
+  ]
+}
